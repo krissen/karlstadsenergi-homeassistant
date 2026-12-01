@@ -8,6 +8,6 @@
 #
 # homeassistant is required to import the integration modules (CI/test only --
 # not a runtime dependency; the manifest carries no HA version constraint).
-homeassistant==2026.10.4
+homeassistant==2026.11.3
 pytest==9.2.0
-pytest-asyncio==1.4.1
+pytest-asyncio==1.5.0
